@@ -1,0 +1,129 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #000;
+  color: #00ff00;
+  font-family: 'Courier New', monospace;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #00ff00;
+}
+
+.title {
+  font-size: 1.8rem;
+  margin: 0;
+  text-shadow: 0 0 5px #00ff00;
+}
+
+.wallet {
+  display: flex;
+  align-items: center;
+}
+
+.address {
+  font-size: 0.9rem;
+  margin-right: 1rem;
+  background-color: #001a00;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+.button {
+  background-color: #003300;
+  color: #00ff00;
+  border: 1px solid #00ff00;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-family: 'Courier New', monospace;
+  transition: all 0.3s;
+}
+
+.button:hover {
+  background-color: #00ff00;
+  color: #000;
+}
+
+.buttonLarge {
+  background-color: #003300;
+  color: #00ff00;
+  border: 1px solid #00ff00;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  font-family: 'Courier New', monospace;
+  transition: all 0.3s;
+  margin-top: 2rem;
+}
+
+.buttonLarge:hover {
+  background-color: #00ff00;
+  color: #000;
+}
+
+.main {
+  flex: 1;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.connectPrompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  text-align: center;
+}
+
+.connectPrompt p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.tokenSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.courseSection {
+  margin-top: 2rem;
+}
+
+.sectionTitle {
+  margin-bottom: 1.5rem;
+  border-bottom: 1px dashed #00ff00;
+  padding-bottom: 0.5rem;
+}
+
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  border-top: 1px solid #00ff00;
+  font-size: 0.9rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .tokenSection {
+    grid-template-columns: 1fr;
+  }
+  
+  .header {
+    flex-direction: column;
+    padding: 1rem;
+  }
+  
+  .title {
+    margin-bottom: 1rem;
+  }
+}

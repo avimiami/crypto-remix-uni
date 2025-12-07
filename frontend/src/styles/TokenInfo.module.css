@@ -1,0 +1,73 @@
+.tokenInfo {
+  background-color: #001a00;
+  border: 1px solid #00ff00;
+  border-radius: 4px;
+  padding: 1.5rem;
+}
+
+.title {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  border-bottom: 1px dashed #00ff00;
+  padding-bottom: 0.5rem;
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  color: #00cc00;
+}
+
+.value {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.progressContainer {
+  width: 100%;
+  height: 12px;
+  background-color: #001100;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progressBar {
+  height: 100%;
+  background-color: #00ff00;
+  transition: width 0.5s ease-in-out;
+}
+
+.progressText {
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+.status {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.active {
+  background-color: #003300;
+  color: #00ff00;
+}
+
+.inactive {
+  background-color: #332200;
+  color: #ff9900;
+}
